@@ -1,0 +1,4 @@
+# runtime pins for fisch-overview-2026 (zxna-476506)
+click>=8,<9
+rich
+# page-zxna-476506
