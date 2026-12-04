@@ -1,0 +1,17 @@
+[project]
+name = "fisch-overview-2026"
+version = "0.3.0"
+description = "Sample preset printer for Fisch"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+fisch-overview-2026 = "fisch_overview_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# page-zxna-476506
