@@ -1,0 +1,7 @@
+# zxna-476506
+.venv/
+Thumbs.db
+*.log
+__pycache__/
+.idea/
+# page-zxna-476506
