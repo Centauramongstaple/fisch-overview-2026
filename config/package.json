@@ -1,0 +1,15 @@
+{
+  "build": "zxna-476506",
+  "stack": [
+    "typescript",
+    "java",
+    "python"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 251,
+  "mark": "page-zxna-476506"
+}
